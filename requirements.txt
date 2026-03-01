@@ -1,6 +1,6 @@
-pandas>=1.3.0
-plotly>=5.0.0
-streamlit>=1.0.0
-requests>=2.25.0
-pm4py>=2.7.0
-PyGithub>=1.55
+pandas
+plotly
+streamlit
+requests
+pm4py
+PyGithub

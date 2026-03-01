@@ -1,0 +1,297 @@
+from,to,avg_delay_hours
+comment_added,assigned,133.18983333333335
+assigned,issue_closed,90.81013888888889
+comment_added,issue_closed,67.4644631710362
+label_removed,comment_added,44.225616531165315
+label_removed,issue_closed,41.177951388888886
+label_added,issue_closed,37.278888888888886
+comment_added,comment_added,36.375588739028046
+label_added,comment_added,33.58109259259259
+label_Warnings,label_added,33.48416666666667
+issue_reopened,comment_added,29.675555555555555
+assigned,comment_added,22.116527777777776
+comment_added,issue_reopened,17.28686507936508
+label_removed,label_removed,11.951631944444445
+issue_closed,comment_added,11.030387596899224
+comment_added,label_added,10.503739035087719
+comment_added,label_removed,9.984066951566952
+issue_closed,label_added,6.7977083333333335
+label_Testing,label_added,3.654027777777778
+label_added,label_added,2.9506517935258096
+label_Enhancement,comment_added,2.8315277777777776
+issue_created,comment_added,2.7178333333333335
+issue_closed,issue_reopened,2.486111111111111
+label_removed,assigned,2.3180555555555555
+label_CI,comment_added,0.9175
+issue_created,issue_closed,0.46685185185185185
+label_added,label_removed,0.43407516339869284
+label_Indexing,comment_added,0.3113888888888889
+label_removed,label_added,0.021312724014336915
+issue_reopened,label_added,0.020925925925925924
+issue_created,label_added,0.019947712418300654
+issue_closed,label_removed,0.018134920634920636
+label_Timedelta,label_added,0.0030555555555555557
+label_pyarrow dtype retention,label_added,0.0005555555555555556
+label_Free Threading,label_added,0.0005555555555555556
+label_Apply,label_added,0.0005555555555555556
+label_good first issue,label_added,0.0005555555555555556
+label_Closing Candidate,label_added,0.0005555555555555556
+label_Copy / view semantics,label_added,0.0004166666666666667
+label_Strings,label_added,0.0004166666666666667
+label_Categorical,label_added,0.0004166666666666667
+label_Window,label_added,0.0004166666666666667
+label_Needs Triage,label_added,0.0003758169934640523
+label_Docs,label_added,0.00037037037037037035
+label_Enhancement,label_added,0.00037037037037037035
+label_Regression,label_added,0.00037037037037037035
+label_Dtype Conversions,label_added,0.00037037037037037035
+label_Needs Discussion,label_added,0.00034722222222222224
+label_Bug,label_added,0.00032051282051282046
+label_Arrow,label_added,0.0003125
+label_Indexing,label_added,0.0002777777777777778
+label_Numeric Operations,label_added,0.0002777777777777778
+label_API Design,label_added,0.0002777777777777778
+label_IO HDF5,label_added,0.0002777777777777778
+label_Non-Nano,label_added,0.0002777777777777778
+label_Windows,label_added,0.0002777777777777778
+label_Frequency,label_added,0.0002777777777777778
+label_Build,label_added,0.0002777777777777778
+label_Constructors,label_added,0.0002777777777777778
+label_Usage Question,label_added,0.0002777777777777778
+label_Duplicate Report,label_added,0.0002777777777777778
+label_IO JSON,label_added,0.0002777777777777778
+label_expressions,label_added,0.0002777777777777778
+issue_closed,issue_closed,6.944444444444444e-05
+issue_created,label_Strings,0.0
+label_Strings,label_Docs,0.0
+issue_created,label_Numeric Operations,0.0
+label_Numeric Operations,label_Strings,0.0
+label_Strings,label_Arrow,0.0
+label_Timedelta,label_Bug,0.0
+label_Bug,label_Needs Discussion,0.0
+label_Needs Discussion,issue_created,0.0
+issue_created,label_Arrow,0.0
+label_Enhancement,assigned,0.0
+assigned,label_cut,0.0
+label_cut,issue_created,0.0
+issue_created,label_expressions,0.0
+label_expressions,label_Needs Discussion,0.0
+label_Numeric Operations,issue_created,0.0
+issue_created,label_Bug,0.0
+label_Bug,label_Arrow,0.0
+assigned,label_Docs,0.0
+label_Docs,issue_created,0.0
+issue_created,label_Copy / view semantics,0.0
+issue_created,label_Indexing,0.0
+label_Closing Candidate,label_Needs Triage,0.0
+label_Needs Triage,issue_created,0.0
+issue_created,label_Enhancement,0.0
+label_Arrow,issue_created,0.0
+label_Bug,label_Missing-data,0.0
+label_Missing-data,label_Regression,0.0
+label_Bug,label_Copy / view semantics,0.0
+label_Copy / view semantics,issue_created,0.0
+label_Indexing,label_Docs,0.0
+label_Python 3.14,label_Reshaping,0.0
+label_Reshaping,label_Bug,0.0
+label_Bug,issue_created,0.0
+label_AI Slop,label_Needs Triage,0.0
+label_Needs Triage,label_Windows,0.0
+label_Windows,label_Bug,0.0
+label_Needs Discussion,label_Apply,0.0
+label_Apply,issue_created,0.0
+issue_created,label_pyarrow dtype retention,0.0
+label_Bug,label_Upstream issue,0.0
+label_Upstream issue,issue_created,0.0
+label_expressions,label_Numeric Operations,0.0
+label_Missing-data,label_Numeric Operations,0.0
+label_Bug,label_Index,0.0
+label_Index,label_Needs Discussion,0.0
+label_Needs Discussion,label_Strings,0.0
+label_Strings,assigned,0.0
+assigned,issue_created,0.0
+label_Strings,issue_created,0.0
+label_Strings,label_IO CSV,0.0
+label_IO CSV,label_Enhancement,0.0
+label_Enhancement,issue_created,0.0
+label_expressions,label_Docs,0.0
+label_Arrow,label_Strings,0.0
+label_Index,issue_created,0.0
+label_Copy / view semantics,label_API Design,0.0
+label_Regression,label_Index,0.0
+label_Index,label_Indexing,0.0
+label_Indexing,issue_created,0.0
+label_Accessors,label_Needs Discussion,0.0
+issue_created,label_Closing Candidate,0.0
+label_Closing Candidate,label_Strings,0.0
+issue_created,label_Needs Triage,0.0
+label_Needs Triage,label_Bug,0.0
+label_Dependencies,issue_created,0.0
+label_Reduction Operations,label_Timedelta,0.0
+label_Strings,label_Regression,0.0
+label_Regression,issue_created,0.0
+issue_created,label_IO HDF5,0.0
+label_IO Format Request,label_Closing Candidate,0.0
+label_Closing Candidate,issue_created,0.0
+label_Timestamp,issue_created,0.0
+label_Indexing,label_Regression,0.0
+label_Needs Triage,label_Docs,0.0
+label_Strings,label_Numeric Operations,0.0
+label_Numeric Operations,label_Bug,0.0
+label_Bug,label_Regression,0.0
+issue_created,label_CI,0.0
+issue_created,label_Performance,0.0
+label_Performance,label_Dtype Conversions,0.0
+label_Bug,label_Testing,0.0
+label_Timestamp,label_IO JSON,0.0
+label_IO JSON,issue_created,0.0
+label_Needs Discussion,label_Error Reporting,0.0
+label_Error Reporting,issue_created,0.0
+issue_created,label_API - Consistency,0.0
+label_API - Consistency,label_Bug,0.0
+label_Bug,assigned,0.0
+assigned,label_Arrow,0.0
+label_Timestamp,label_API Design,0.0
+label_API Design,issue_created,0.0
+issue_created,label_Timedelta,0.0
+label_Timedelta,label_Non-Nano,0.0
+label_Needs Triage,label_Enhancement,0.0
+issue_created,label_Timestamp,0.0
+label_Timestamp,label_Non-Nano,0.0
+label_Non-Nano,label_Bug,0.0
+issue_created,label_Docs,0.0
+label_Docs,label_Indexing,0.0
+label_Closing Candidate,label_Enhancement,0.0
+issue_created,label_Build,0.0
+label_Build,label_Closing Candidate,0.0
+label_Closing Candidate,label_Windows,0.0
+label_Bug,label_Compat,0.0
+label_Compat,label_Error Reporting,0.0
+label_ExtensionArray,label_Needs Discussion,0.0
+label_Needs Discussion,label_Enhancement,0.0
+label_pyarrow dtype retention,label_Groupby,0.0
+label_Groupby,label_Bug,0.0
+label_Missing-data,label_Categorical,0.0
+label_Bug,label_Indexing,0.0
+label_Indexing,label_Arrow,0.0
+label_Enhancement,label_Needs Discussion,0.0
+issue_created,label_Window,0.0
+label_Enhancement,label_Indexing,0.0
+label_Deprecate,label_Transformations,0.0
+label_Transformations,issue_created,0.0
+issue_created,label_Series,0.0
+label_Series,label_Needs Discussion,0.0
+label_Bug,label_Needs Triage,0.0
+label_IO JSON,label_Bug,0.0
+label_Bug,label_IO SQL,0.0
+label_IO SQL,label_Needs Triage,0.0
+label_Closing Candidate,label_Sparse,0.0
+label_Sparse,label_Bug,0.0
+label_IO CSV,label_Error Reporting,0.0
+label_Error Reporting,label_Enhancement,0.0
+issue_created,label_Needs Discussion,0.0
+label_Needs Discussion,label_Docs,0.0
+label_IO CSV,label_Bug,0.0
+label_CI,label_Docs,0.0
+label_Bug,label_Build,0.0
+label_Build,issue_created,0.0
+label_Build,label_Docs,0.0
+label_Needs Discussion,label_Bug,0.0
+label_Docs,label_Needs Triage,0.0
+label_API - Consistency,label_Strings,0.0
+label_IO Excel,issue_created,0.0
+label_Bug,label_Free Threading,0.0
+label_Arrow,label_Upstream issue,0.0
+label_Upstream issue,label_IO Data,0.0
+label_IO Data,issue_created,0.0
+label_Needs Discussion,label_Styler,0.0
+label_Styler,label_Enhancement,0.0
+label_Upstream issue,label_Sorting,0.0
+label_Sorting,label_Bug,0.0
+label_Strings,label_Bug,0.0
+label_Performance,label_Groupby,0.0
+label_Groupby,issue_created,0.0
+issue_created,label_Apply,0.0
+label_Error Reporting,label_Bug,0.0
+label_IO Data,label_Bug,0.0
+label_Bug,label_IO CSV,0.0
+label_IO CSV,issue_created,0.0
+issue_created,label_Groupby,0.0
+issue_created,label_Frequency,0.0
+label_Strings,label_Testing,0.0
+issue_created,label_good first issue,0.0
+label_good first issue,label_Docs,0.0
+label_Reshaping,issue_created,0.0
+label_Arrow,label_IO Excel,0.0
+label_IO Excel,label_Bug,0.0
+label_Release,issue_created,0.0
+label_Bug,label_Strings,0.0
+label_Bug,label_Window,0.0
+label_ExtensionArray,label_Strings,0.0
+label_Bug,label_Constructors,0.0
+issue_created,label_IO Data,0.0
+label_IO Data,label_Regression,0.0
+label_Regression,label_Strings,0.0
+label_Apply,label_Dtype Conversions,0.0
+issue_created,label_Missing-data,0.0
+label_Missing-data,label_Bug,0.0
+label_Missing-data,issue_created,0.0
+label_Regression,label_Groupby,0.0
+label_Groupby,label_Categorical,0.0
+issue_created,label_Dtype Conversions,0.0
+label_Bug,label_expressions,0.0
+label_expressions,issue_created,0.0
+label_Apply,label_Groupby,0.0
+label_Groupby,label_Enhancement,0.0
+label_Performance,issue_created,0.0
+label_Docs,assigned,0.0
+label_Refactor,label_Enhancement,0.0
+label_Dtype Conversions,label_Enhancement,0.0
+label_IO HDF5,label_Bug,0.0
+label_Bug,label_Non-Nano,0.0
+label_Non-Nano,issue_created,0.0
+label_Upstream issue,label_IO Parquet,0.0
+label_IO Parquet,issue_created,0.0
+label_Needs Discussion,label_Closing Candidate,0.0
+label_Closing Candidate,label_Docs,0.0
+label_Strings,label_Usage Question,0.0
+label_Closing Candidate,label_Reshaping,0.0
+label_Reshaping,label_Enhancement,0.0
+label_Timedelta,label_Regression,0.0
+label_Regression,label_Bug,0.0
+label_Bug,label_Duplicate Report,0.0
+label_Duplicate Report,issue_created,0.0
+label_Enhancement,label_Needs Triage,0.0
+label_expressions,label_Enhancement,0.0
+label_Enhancement,label_Missing-data,0.0
+label_Docs,label_IO Data,0.0
+label_Indexing,label_Performance,0.0
+label_Datetime,issue_created,0.0
+issue_created,label_Warnings,0.0
+label_Apply,label_Needs Discussion,0.0
+label_Needs Discussion,label_Deprecate,0.0
+label_Deprecate,issue_created,0.0
+label_Period,issue_created,0.0
+issue_created,label_API Design,0.0
+label_API Design,label_Numeric Operations,0.0
+label_Numeric Operations,label_Timedelta,0.0
+label_Strings,label_IO HDF5,0.0
+label_Needs Triage,label_IO JSON,0.0
+label_Testing,label_Bug,0.0
+label_Docs,label_Closing Candidate,0.0
+label_Closing Candidate,label_Deprecate,0.0
+label_Needs Triage,label_Performance,0.0
+label_Arrow,label_Needs Discussion,0.0
+label_Needs Discussion,label_Dtype Conversions,0.0
+label_Dtype Conversions,label_Bug,0.0
+label_Arrow,label_Dtype Conversions,0.0
+label_Dtype Conversions,label_Closing Candidate,0.0
+label_Datetime,label_Performance,0.0
+label_Datetime,label_Bug,0.0
+label_Bug,label_Frequency,0.0
+label_Sorting,label_Series,0.0
+label_Series,issue_created,0.0
+issue_created,assigned,0.0
+assigned,label_Bug,0.0
+label_Closing Candidate,label_Build,0.0
+label_added,label_Needs Triage,0.0

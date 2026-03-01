@@ -1,0 +1,75 @@
+activity,frequency,category
+comment_added,834,Semi-Automated
+label_added,590,Semi-Automated
+issue_closed,219,Fully Automatable
+issue_created,200,Fully Automatable
+label_removed,139,Semi-Automated
+label_Bug,91,Manual
+label_Needs Triage,45,Manual
+label_Docs,38,Manual
+label_Enhancement,27,Manual
+label_Strings,20,Manual
+label_Arrow,19,Manual
+label_Needs Discussion,19,Manual
+label_Closing Candidate,13,Manual
+assigned,12,Semi-Automated
+issue_reopened,11,Fully Automatable
+label_Indexing,11,Fully Automatable
+label_Regression,10,Fully Automatable
+label_Performance,7,Fully Automatable
+label_Numeric Operations,6,Fully Automatable
+label_Build,6,Fully Automatable
+label_Timestamp,6,Fully Automatable
+label_Apply,6,Fully Automatable
+label_Dtype Conversions,6,Fully Automatable
+label_expressions,6,Fully Automatable
+label_Groupby,6,Fully Automatable
+label_Missing-data,6,Fully Automatable
+label_Copy / view semantics,5,Fully Automatable
+label_Timedelta,5,Fully Automatable
+label_Error Reporting,4,Fully Automatable
+label_IO CSV,4,Fully Automatable
+label_Deprecate,4,Semi-Automated
+label_IO Data,4,Fully Automatable
+label_Reshaping,4,Fully Automatable
+label_Upstream issue,4,Manual
+label_API Design,3,Manual
+label_Testing,3,Manual
+label_Frequency,3,Manual
+label_Datetime,3,Fully Automatable
+label_IO JSON,3,Fully Automatable
+label_Non-Nano,3,Fully Automatable
+label_Index,3,Fully Automatable
+label_IO HDF5,3,Fully Automatable
+label_Windows,2,Manual
+label_IO Excel,2,Fully Automatable
+label_good first issue,2,Manual
+label_Series,2,Fully Automatable
+label_Transformations,2,Fully Automatable
+label_Window,2,Fully Automatable
+label_Categorical,2,Fully Automatable
+label_pyarrow dtype retention,2,Fully Automatable
+label_ExtensionArray,2,Fully Automatable
+label_API - Consistency,2,Manual
+label_Duplicate Report,2,Semi-Automated
+label_Sorting,2,Fully Automatable
+label_CI,2,Fully Automatable
+label_Constructors,1,Fully Automatable
+label_Usage Question,1,Manual
+label_Warnings,1,Fully Automatable
+label_Release,1,Fully Automatable
+label_IO Parquet,1,Fully Automatable
+label_Refactor,1,Semi-Automated
+label_IO Format Request,1,Fully Automatable
+label_Styler,1,Fully Automatable
+label_Free Threading,1,Fully Automatable
+label_Sparse,1,Fully Automatable
+label_IO SQL,1,Fully Automatable
+label_Compat,1,Fully Automatable
+label_Reduction Operations,1,Fully Automatable
+label_Dependencies,1,Fully Automatable
+label_Accessors,1,Fully Automatable
+label_AI Slop,1,Manual
+label_Python 3.14,1,Manual
+label_cut,1,Fully Automatable
+label_Period,1,Fully Automatable
